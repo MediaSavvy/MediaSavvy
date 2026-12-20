@@ -93,6 +93,8 @@ Make sure to get a VPN before torrenting
 
 - [Flud](https://play.google.com/store/apps/details?id=com.delphicoder.flud)
 
+- [Maglev](https://github.com/Kaos599/Maglev)
+
 ***
 
 ### [Android System-Wide Adblocking](https://mediasavvy.pages.dev/Wiki/Adblocking.html#adblockers-for-android)
